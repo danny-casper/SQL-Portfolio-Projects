@@ -1,2 +1,2 @@
-# SQL-Portfolio-Projects
+# SQL-Analytics-Projects
 A collection of SQL scripts for cleaning and analyzing data
