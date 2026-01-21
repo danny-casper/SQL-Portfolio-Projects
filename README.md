@@ -2,7 +2,7 @@
 
 A set of SQL case studies focused on practical analysis and decision-oriented questions.
 
-This repository reflects how I approach data work: framing problems clearly, writing readable SQL, and communicating results in a way that’s easy for others to use.
+This repository reflects how I approach data work: framing problems clearly, writing SQL, and communicating results in a way that’s easy for others to use.
 
 ---
 
@@ -12,8 +12,6 @@ This repository reflects how I approach data work: framing problems clearly, wri
 - Clean, maintainable SQL (joins, aggregations, filters, subqueries)  
 - Comfort working from questions → data → insight  
 - Clear written context around assumptions and results  
-
-The emphasis is on usefulness and clarity, not clever queries.
 
 ---
 
@@ -27,8 +25,6 @@ sql-analytics-portfolio/
 │ │ ├── queries.sql # Analysis
 │ │ └── insights.md # Findings and takeaways
 ├── README.md
-
-Each case study is self-contained and intended to be skimmed quickly.
 
 ---
 
